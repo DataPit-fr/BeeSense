@@ -1,0 +1,6 @@
+sensors:
+  temperature: true
+  humidity: true
+  weight: true
+  microphone: true
+  camera: false

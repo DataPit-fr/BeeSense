@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+numpy
+pandas
+scipy
+librosa
+torch
+torchvision
+onnxruntime
+pillow
+pyyaml
+matplotlib
+soundfile

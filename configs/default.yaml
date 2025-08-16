@@ -1,0 +1,13 @@
+project: "BeeSense"
+data:
+  raw: "data/raw"
+  processed: "data/processed"
+sensors:
+  sample_rate: 22050
+  temp_interval_s: 300
+model:
+  type: "cnn_spectrogram"
+  img_size: 224
+  epochs: 30
+edge:
+  tflite: true
